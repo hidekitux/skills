@@ -39,7 +39,7 @@ jobs:
           fi
       - name: Audit GitHub Actions workflows and actions
         if: steps.changed.outputs.github-changed == 'true'
-        uses: zizmorcore/zizmor-action@cc914d7f3750a2d13d75c7f184a1060aa0e9d482 # v0.6.4
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           # advanced-security: true uploads SARIF to GitHub Code Scanning,
           # which adds the unnameable `Code scanning results / zizmor` check.
